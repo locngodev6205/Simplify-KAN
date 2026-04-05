@@ -26,12 +26,6 @@ def B_batch(x, grid, k=0, extend=True, device='cpu'):
         spline values : 3D torch.tensor
             shape (batch, in_dim, G+k). G: the number of grid intervals, k: spline order.
       
-    Example
-    -------
-    >>> from kan.spline import B_batch
-    >>> x = torch.rand(100,2)
-    >>> grid = torch.linspace(-1,1,steps=11)[None, :].expand(2, 11)
-    >>> B_batch(x, grid, k=3).shape
     '''
     
     x = x.unsqueeze(dim=2)
